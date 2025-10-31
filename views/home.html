@@ -3,9 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Booking</title>
+    <link rel="stylesheet" href="css/midterm.css">
 </head>
 <body>
-    <p>testing</p>
+  <div class="container">
+    <div class="banner">
+        <img src="/Banner.png" alt="Vacation Banner">
+        <div class="banner-text">Plan Your Dream Vacation</div>
+    </div>
+
+    <form>
+        <h3>Destination</h3>
+        <select id = "Destination" name = "Destination">
+                    <option value="Choose">-- Select a Destination --</option>
+                    <option value="NY">New York, United States</option>
+                    <option value="T">Tokyo, Japan</option>
+                    <option value="B">Berlin, Germany</option>
+                    <option value="M">Moscow, Russia</option>
+                    <option value="To">Toronto, Canada</option>
+        </select>
+        <h3> Departure date </h3>
+        <h3> Number of passangers</h3>
+        <date></date>
+        <input type="text" id="Num" name="num"> 0 <br>
+        <button type="submit" id="reserve-button">Find my Vacation</button>
+    </form>
+  </div>
 </body>
 </html>
